@@ -45,7 +45,7 @@ function Proyectos() {
       <div className="mx-auto max-w-6xl px-5">
         <div className="mb-10 flex items-center gap-4">
           <h2 className="font-display text-xl uppercase leading-[1.05] text-texto md:text-6xl">
-          <span className="bg-menta px- text-fondo">Proyectos</span>
+          <span className="bg-menta px-2 text-fondo">Proyectos</span>
           </h2>
           <span className="h-px flex-1 bg-borde"></span>
         </div>

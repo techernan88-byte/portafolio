@@ -25,7 +25,7 @@ function Demos() {
       <div className="mx-auto max-w-6xl px-5">
         <div className="mb-3 flex items-center gap-4">
           <h2 className="font-display text-xl uppercase leading-[1.05] text-texto md:text-6xl">
-          <span className="bg-lima px- text-fondo">Demos</span>
+          <span className="bg-lima px-2 text-fondo">Demos</span>
           </h2>
           <span className="h-px flex-1 bg-borde"></span>
         </div>

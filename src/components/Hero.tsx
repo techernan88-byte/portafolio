@@ -10,7 +10,7 @@ function Hero() {
           </span>
 
           <h1 className="font-display text-5xl uppercase leading-[1.2] text-texto md:text-6xl">
-            Analista de <span className="bg-menta px- text-fondo">Sistemas</span><br />
+            Analista de <span className="bg-menta px-2 text-fondo">Sistemas</span><br />
             Construyo <span className="bg-menta px-2 text-fondo">back-end.</span><br />
             Diseño <span className="bg-limon px-2 text-fondo">DB</span>
           </h1>
