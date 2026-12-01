@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+@theme {
+  --color-fondo: #0d160f;
+  --color-superficie: #16211a;
+  --color-claro: #37463d;
+  --color-texto: #eef2ec;
+  --color-suave: #9aa89d;
+  --color-borde: #243029;
+  --color-limon: #ffe566;
+  --color-menta: #5fe3c0;
+  --color-cielo: #7fd0f7;
+  --color-coral: #ff9d7a;
+  --color-morado: #bda6ff;
+  --color-lima: #d7e06a;
+
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Anton", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--font-sans);
+}
+
+.bisel {
+  clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+}
+
+.bisel-sm {
+  clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px);
+}
+
+.dots {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
